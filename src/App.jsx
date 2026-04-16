@@ -15,7 +15,7 @@ const navLinks = [
   { id: 'contact', label: 'Contact' },
 ];
 
-const companyName = 'Webworx India';
+const companyName = 'WebworxIndia';
 
 function App() {
   const [selectedProject, setSelectedProject] = useState(null);
